@@ -1,0 +1,7 @@
+title = "NearKart Gitleaks configuration"
+
+[allowlist]
+description = "Supabase publishable client keys are designed to be exposed in client applications; never put service_role or secret keys here."
+regexes = [
+  '''sb_publishable_[A-Za-z0-9_-]+''',
+]
